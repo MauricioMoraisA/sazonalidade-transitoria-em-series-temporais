@@ -1,0 +1,18 @@
+# Local Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Local configuration and private working files
+.env
+.env.*
+/private/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
